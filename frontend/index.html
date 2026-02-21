@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог товаров</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Каталог товаров</h1>
+            <p>Интернет-магазин электроники, одежды и книг</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="loading" class="loading">Загрузка товаров...</div>
+        <div id="error" class="error" style="display: none;"></div>
+        <div id="products" class="products-grid"></div>
+    </main>
+
+    <!-- Модальное окно для деталей товара -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
